@@ -145,5 +145,5 @@ For the full SEO setup, with its subagents and extensions, use the original [cla
 
 ## Licence
 
-- The `seo*` skills are third-party work: see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
-- No licence has been chosen yet for the `rz*` skills.
+- The `rz*` skills are under the [MIT licence](LICENSE): you can use, change and share them if you keep the copyright notice.
+- The `seo*` skills are third-party work with their own notices: see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
