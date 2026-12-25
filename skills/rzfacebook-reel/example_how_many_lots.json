@@ -1,0 +1,48 @@
+[
+  {"duration": 4.5, "elements": [
+    [0.1, "label", "RISK MANAGEMENT"],
+    [0.3, "title", ["How many lots", 120, "white", 650]],
+    [0.5, "title", ["should you trade?", 120, "gold", 800]],
+    [1.4, "text", ["Most traders get this wrong", 58, "muted", 1040]],
+    [1.8, "arrow", 1160]
+  ]},
+  {"duration": 5, "elements": [
+    [0.1, "label", "THE MISTAKE"],
+    [0.3, "title", ["Same lot size", 110, "red", 650]],
+    [0.45, "title", ["on every trade", 110, "white", 780]],
+    [1.6, "text", ["Your stop-loss changes.", 62, "muted", 1000]],
+    [2.4, "text", ["Your risk should NOT.", 70, "gold", 1100]]
+  ]},
+  {"duration": 5.5, "elements": [
+    [0.1, "label", "THE FORMULA"],
+    [0.3, "title", ["Lot size =", 110, "white", 560]],
+    [0.9, "card", ["Account  x  Risk %", 74, "gold", 720]],
+    [1.4, "divider", 860],
+    [1.7, "card", ["Stop (pips)  x  Pip value", 66, "white", 900]],
+    [2.6, "text", ["Pip value = $ per pip for 1 standard lot", 44, "muted", 1090]]
+  ]},
+  {"duration": 8.5, "elements": [
+    [0.1, "label", "EXAMPLE  ·  EUR/USD"],
+    [0.4, "row", ["Account", "$2,000", 520]],
+    [1.2, "row", ["Risk 1%", "$20", 640]],
+    [2.0, "row", ["Stop-loss", "40 pips", 760]],
+    [2.8, "row", ["Pip value (1 lot)", "$10", 880]],
+    [3.8, "text", ["20 ÷ (40 x 10)", 72, "muted", 1040]],
+    [4.6, "big", ["= 0.05 lots", 150, "green", 1150]]
+  ]},
+  {"duration": 4.5, "elements": [
+    [0.1, "label", "THE KEY"],
+    [0.3, "title", ["Wider stop?", 110, "white", 600]],
+    [0.6, "title", ["Smaller position.", 110, "gold", 730]],
+    [1.6, "text", ["80-pip stop  ->  0.025 lots", 62, "muted", 920]],
+    [2.4, "text", ["Your risk stays $20.", 70, "green", 1020]]
+  ]},
+  {"duration": 5, "elements": [
+    [0.1, "title", ["Full risk guide", 100, "white", 600]],
+    [0.3, "title", ["link in comments", 100, "gold", 720]],
+    [0.8, "arrow", 860],
+    [1.3, "brand", 1060],
+    [1.8, "text", ["Follow for more forex lessons", 52, "muted", 1180]],
+    [2.2, "text", ["Education only, not financial advice. Trading carries high risk.", 32, "muted", 1750]]
+  ]}
+]
